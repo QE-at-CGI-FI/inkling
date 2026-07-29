@@ -36,7 +36,7 @@ export default function Home() {
       <header className="flex items-center justify-between">
         <Logo />
         <div className="flex items-center gap-3">
-          <span className="text-xs text-ink/40">for promises, not deadlines</span>
+          <span className="text-xs text-ink/40">for expectations, not deadlines</span>
           <ClientVisibilityToggle />
           <DataActions />
         </div>

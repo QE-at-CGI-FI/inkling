@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "inkling",
-  description: "Uncertain todo management — for promises, not deadlines.",
+  description: "Uncertain todo management — for expectations, not deadlines.",
 };
 
 export default function RootLayout({
